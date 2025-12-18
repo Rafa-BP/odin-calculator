@@ -1,6 +1,8 @@
 * {
     margin: 0px;
     padding: 0px;
+
+    border-radius: 5px;
 }
 
 .container {
@@ -10,4 +12,42 @@
 .center {
     justify-content: center;
     align-items: center;
+}
+
+.calculator {
+    padding: 8px;
+    width: 200px;
+
+    flex-direction: column;
+
+    background-color: lightgray;
+
+    border: 2px;
+    border-style: solid;
+}
+
+.math-button {
+    height: 40px;
+    width: 40px;
+
+    margin: 3px;
+    
+    font-size: large;
+
+    background-color: #FFD580;
+
+    border: 2px;
+    border-color: orange;
+    border-style: solid;
+}
+
+#expression {
+    background-color: #6082CC;
+    border-color: #376ee4;
+}
+
+#input-view {
+    height: 25px;
+
+    margin: 3px;
 }
