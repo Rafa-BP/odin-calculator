@@ -26,7 +26,7 @@
     border-style: solid;
 }
 
-.math-button {
+#math-button {
     height: 40px;
     width: 40px;
 
@@ -41,13 +41,24 @@
     border-style: solid;
 }
 
+#dot,
+#equals,
+#clear,
 #expression {
     background-color: #6082CC;
     border-color: #376ee4;
+
+    height: 40px;
+    width: 40px;
+
+    margin: 3px;
+    
+    font-size: large;
 }
 
 #input-view {
-    height: 25px;
-
+    height: 35px;
+    width: 65%;
+    
     margin: 3px;
 }
